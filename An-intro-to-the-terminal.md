@@ -24,4 +24,7 @@ This guide is to explain how to use terminals and to give you a basic overview o
 * * is a useful wild card
 * wc is a word count command
 * wc *.pdb word counts all files that have a .pdb file
-* relative vs absolute paths using the tilda (~) to make it an absolute whereever you are it will go to that area 
+* relative vs absolute paths using the tilda (~) to make it an absolute whereever you are it will go to that area
+
+## The Unix bootcamp
+### This is a direct model off the Griffith lab github but simplified and expanded for understanding 
