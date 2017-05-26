@@ -10,7 +10,7 @@ This guide is to explain how to use terminals and to give you a basic overview o
 * “pwd” -prints workrking directory
 * “cd..” - takes you back down a directory
 * “tab” - auto complete
-* “cd ~ “ -takes you back to your home directory
+* “cd ~ “ -takes you back to your home directory. a tilde character (`~``) works because Unix uses the tilde character as a short-hand way of specifying a home directory.
 * “cd -” - chsanges to previous directory
 * “cd~/directory/seconddirectory” - tells you where you want to run shell stuff 
 * “cd/” - takes you back to the root of all life as you know it
