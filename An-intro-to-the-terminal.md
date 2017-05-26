@@ -44,7 +44,14 @@ This guide is to explain how to use terminals and to give you a basic overview o
 
 *  | <- this is the piping command which allows you to pipe one unix commands output to another so you could use grep to search for a file and the the wc command to word count it in one line of code.  **Whenever making a long pipe, test each step as you build it!**  also  **ensure you do your commands to the sever that Dini and Sam administer as a piped command otherwsie you'll pss him off!**
 
-
+# Reccomended modules for learning Uix shell
 
 ## The Unix bootcamp
 ### This is a direct model off the Griffith lab github but simplified and expanded for understanding 
+
+Found here:
+
+## Learning shell
+### This is an interactive website that builds off the griffith lab tutorial above and teaches you to use shell and write shell programmes
+
+Foudn here: http://www.learnshell.org/
