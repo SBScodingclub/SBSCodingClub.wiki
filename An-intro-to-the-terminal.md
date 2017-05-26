@@ -25,6 +25,26 @@ This guide is to explain how to use terminals and to give you a basic overview o
 * wc is a word count command
 * wc *.pdb word counts all files that have a .pdb file
 * relative vs absolute paths using the tilda (~) to make it an absolute whereever you are it will go to that area
+* "touch" allows the generation of a empty file. i.e ubuntu@:~/workspace/Learning_unix$ touch test.txt
+
+* Echo is useful to echo text which by itself isnt helpful but you can redirect the tect using the '>' character to put files into a txt file i.e  ubuntu@:~/workspace/Learning_unix$ echo "Call me Ishmael." > opening_lines.txt
+
+* less allows us tosee the opening lines of a text document.
+
+* cat The cat command also ddisplays the content of files directly in the command line. ou can use cat to quickly combine multiple files or, if you wanted to, make a copy of an existing file: cat opening_lines.txt > file_copy.txt
+
+* > vs >> . Notice that we use >> and not just >. This operator will append to a file. If we only used >, we would end up overwriting the file. 
+
+* Nano is a basic terminal text edit you could open by typing: nano example_text_file.txt.  to use ithe commands at the bottom this symbol '^' means control so control+ a letter
+
+*grep allows for the searchoing of files to find lines that match a certain pattern. It has a lot of modifiers that you ass after the grep i.e: grep -i opening_lines.txt
+
+                * (-i) ignores case while matching
+
+
+*  | <- this is the piping command which allows you to pipe one unix commands output to another so you could use grep to search for a file and the the wc command to word count it in one line of code.  **Whenever making a long pipe, test each step as you build it!**  also  **ensure you do your commands to the sever that Dini and Sam administer as a piped command otherwsie you'll pss him off!**
+
+
 
 ## The Unix bootcamp
 ### This is a direct model off the Griffith lab github but simplified and expanded for understanding 
