@@ -49,7 +49,7 @@ This guide is to explain how to use terminals and to give you a basic overview o
 ## The Unix bootcamp
 ### This is a direct model off the Griffith lab github but simplified and expanded for understanding 
 
-Found here:
+Found here: [Griffith lab Unix bootcamp tutorial](https://github.com/griffithlab/rnaseq_tutorial/wiki/Unix-Bootcamp)
 
 ## Learning shell
 ### This is an interactive website that builds off the griffith lab tutorial above and teaches you to use shell and write shell programmes
