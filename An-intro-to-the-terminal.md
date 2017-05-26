@@ -4,7 +4,7 @@ This guide is to explain how to use terminals and to give you a basic overview o
 
 ## Basic Bash commands
 
-* “-F” lists working directories and files / unsure what -f does, but its similar, lists everything
+* `-F` lists working directories and files / unsure what -f does, but its similar, lists everything
 * “ls” – lists whats avaibale in the current directory
 * “cd” - changes the directory
 * “pwd” -prints workrking directory
@@ -43,6 +43,8 @@ This guide is to explain how to use terminals and to give you a basic overview o
 
 
 *  | <- this is the piping command which allows you to pipe one unix commands output to another so you could use grep to search for a file and the the wc command to word count it in one line of code.  **Whenever making a long pipe, test each step as you build it!**  also  **ensure you do your commands to the sever that Dini and Sam administer as a piped command otherwsie you'll pss him off!**
+
+*top and htop resource analysis 
 
 # Reccomended modules for learning Uix shell
 
