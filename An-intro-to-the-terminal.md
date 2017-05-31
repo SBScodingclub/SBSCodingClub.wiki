@@ -60,7 +60,7 @@ relative vs absolute paths using the tilda `~` to make it an absolute wherever y
 
 * `top` and `htop` resource analysis, this lets you see what is running and how much resource (cpu allocation / memory) it is using.
 
-# Recommended modules for learning Uix shell
+# Recommended modules for learning Unix shell
 
 ## The Unix bootcamp
 ### This is a direct model off the Griffith lab github but simplified and expanded for understanding 
