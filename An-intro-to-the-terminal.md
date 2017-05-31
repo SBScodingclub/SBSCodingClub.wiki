@@ -2,51 +2,65 @@
 
 This guide is to explain how to use terminals and to give you a basic overview of how terminals work. A terminal simply a basic command line interpreter which allows you to issue simple commands to the machine and string longer sets of commands together. UNIX operating systems utilize all have a terminal present called the **Unix shell** and the unix shell speaks multiple languages but it's main one we are discussing is Bash.  The Unix shell is so ubiquitously used that it has even been introduced  to windows 10. 
 
+Some basic terminology to be aware of
+
+* Directory: this is the unix name for a folder
+	* e.g. on macOS the home directory for a user, say “Victoria”, would be `/Users/Victoria`
+	* And their documents folder would be found at `/Users/Victoria/Documents` or `~/Documents`
+	* In bash the `~` character denotes the home directory.
+* A *path* is the textual representation of a directory, e.g. the path to Victoria’s documents folder is either  `/Users/Victoria/Documents` or `~/Documents`
+
 ## Basic Bash commands
 
-* `-F` lists working directories and files / unsure what -f does, but its similar, lists everything
-* “ls” – lists whats avaibale in the current directory
-* “cd” - changes the directory
-* “pwd” -prints workrking directory
-* “cd..” - takes you back down a directory
-* “tab” - auto complete
-* “cd ~ “ -takes you back to your home directory. a tilde character (`~``) works because Unix uses the tilde character as a short-hand way of specifying a home directory.
-* “cd -” - chsanges to previous directory
-* “cd~/directory/seconddirectory” - tells you where you want to run shell stuff 
-* “cd/” - takes you back to the root of all life as you know it
-* “cd.” . = directory where I am so its like saying change directory to where I am
-* “mkdir” make directory command don't put spaces between folder names, use underscores or you have to do some bull shit fuckery with slashes
-* “rm” rm – draft.txt BE CAREFUL it removes directorys rm ~ would delete EVERYTHING 
-* rm –r is recursive delete
-* cp is a copy command
-* Mv is the move rename and move commad
+
+* `ls` – lists whats avaibale in the current directory
+* `ls -F` lists working directories and files / unsure what -f does, but its similar, lists everything
+* `cd` - changes the directory
+* `pwd` -prints workrking directory
+* `cd ..` - takes you back up a directory
+* `cd ~ ` -takes you back to your home directory. a tilde character (`~``) works because Unix uses the tilde character as a short-hand way of specifying a home directory.
+* `cd -` changes to previous directory
+* `cd~/directory/seconddirectory` - tells you where you want to run shell stuff 
+* `cd/` - takes you back to the root of all life as you know it
+* `cd .` goes nowhere, `.` points to where I am so its like saying change directory to where I am
+* While typing a path / variable / command pressing tab will attempt to autocomplete the name, e.g. typing `/Users/Vic` and then tab would autocomplete to `Users/Victoria`. This is really useful for 
+* `mkdir` make directory command don't put spaces between folder names, use underscores or you have to do some bull shit fuckery with slashes (`\` is used to escape whitespace
+* `rm `e.g. `rm – draft.txt` Once melted it’s much harder to recover things than if put into the recycling bin so be careful
+* `rm –r `is recursive delete
+	* BE CAREFUL it removes directorys `rm -r ~` would delete EVERYTHING (maybe)
+* `cp` is a copy command. `cp -r` to copy directories
+* `mv` is the move rename and move command
+* syntax for `cp `/`mv	` is `cp path/to/file new/location/and/name`
+	* This will overwrite existing files so think about what you’re doing
 * ALSO display file path to picture lets you view images form the terminal
-* * is a useful wild card
-* wc is a word count command
-* wc *.pdb word counts all files that have a .pdb file
-* relative vs absolute paths using the tilda (~) to make it an absolute whereever you are it will go to that area
-* "touch" allows the generation of a empty file. i.e ubuntu@:~/workspace/Learning_unix$ touch test.txt
+* `*` is a useful wild card — this allows the rest of a name to match any pattern e.g. `ls ~/Do*` would list files for both `Downloads` and `Documents` 
+* `wc` is a word count command
+*  `wc *.pdb` word counts all files that have a .pdb file
+* `wc -l file.txt` tells you how many lines in `files.txt`
+* 
+relative vs absolute paths using the tilda `~` to make it an absolute wherever you are it will go to that area
+* `touch` allows the generation of a empty file. i.e `ubuntu@:~/workspace/Learning_unix$ touch test.txt`
 
-* Echo is useful to echo text which by itself isnt helpful but you can redirect the tect using the '>' character to put files into a txt file i.e  ubuntu@:~/workspace/Learning_unix$ echo "Call me Ishmael." > opening_lines.txt
+* `echo` is useful to paste inputs to the terminal screen text which by itself isnt super helpful but you can redirect the text using the '>' character to put files into a txt file i.e  `ubuntu@:~/workspace/Learning_unix$ echo "Call me Ishmael." > opening_lines.txt`
 
-* less allows us tosee the opening lines of a text document.
+* `less` allows us to see the opening lines of a text document.
 
-* cat The cat command also ddisplays the content of files directly in the command line. ou can use cat to quickly combine multiple files or, if you wanted to, make a copy of an existing file: cat opening_lines.txt > file_copy.txt
+* `cat` The cat command also displays the content of files directly in the command line. You can use cat to quickly combine multiple files or, if you wanted to, make a copy of an existing file: `cat opening_lines.txt next_idea.txt > two_ideas.txt`
 
-* > vs >> . Notice that we use >> and not just >. This operator will append to a file. If we only used >, we would end up overwriting the file. 
+* `>` vs `>>` . Notice that we use `>>` and not just `>`. The `>>` operator will append to a file. If we only used `>`, we would end up overwriting the file. 
 
-* Nano is a basic terminal text edit you could open by typing: nano example_text_file.txt.  to use ithe commands at the bottom this symbol '^' means control so control+ a letter
+* Nano is a basic terminal text edit you could open by typing: `nano example_text_file.txt`.  to use the commands at the bottom this symbol '^' means control so control+ a letter
 
-*grep allows for the searchoing of files to find lines that match a certain pattern. It has a lot of modifiers that you ass after the grep i.e: grep -i opening_lines.txt
+* `grep` allows for the searchoing of files to find lines that match a certain pattern. It has a lot of modifiers that you add after the grep i.e: `grep -i “opening_lines.txt”`
 
                 * (-i) ignores case while matching
 
 
-*  | <- this is the piping command which allows you to pipe one unix commands output to another so you could use grep to search for a file and the the wc command to word count it in one line of code.  **Whenever making a long pipe, test each step as you build it!**  also  **ensure you do your commands to the sever that Dini and Sam administer as a piped command otherwsie you'll pss him off!**
+*  `|` <- this is the piping command which allows you to pipe one unix commands output to another so you could use grep to search for a file and the the `wc` command to word count it in one line of code.  **Whenever making a long pipe, test each step as you build it!** 
 
-*top and htop resource analysis 
+*`top` and `htop` resource analysis, this lets you see what is running and how much resource (cpu allocation / memory) it is using.
 
-# Reccomended modules for learning Uix shell
+# Recommended modules for learning Uix shell
 
 ## The Unix bootcamp
 ### This is a direct model off the Griffith lab github but simplified and expanded for understanding 
