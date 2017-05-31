@@ -1,6 +1,6 @@
 # Terminals
 
-This guide is to explain how to use terminals and to give you a basic overview of how terminals work. A terminal simply a basic command line interpreter which allows you to issue simple commands to the machine and string longer sets of commands together. UNIX operating systems utilize all have a terminal present called the **Unix shell** and the unix shell speaks multiple languages but it's main one we are discussing is Bash.  The Unix shell is so ubiquitously used that it has even been introduced  to windows 10. 
+This guide is to explain how to use terminals and to give you a basic overview of how terminals work. A terminal simply a basic command line interpreter which allows you to issue simple commands to the machine and string longer sets of commands together. UNIX operating systems utilise all have a terminal present called the **Unix shell** and the unix shell speaks multiple languages but it's main one we are discussing is Bash.  The Unix shell is so ubiquitously used that it has even been introduced  to windows 10. 
 
 Some basic terminology to be aware of
 
@@ -13,10 +13,10 @@ Some basic terminology to be aware of
 ## Basic Bash commands
 
 
-* `ls` – lists whats avaibale in the current directory
+* `ls` – lists whats available in the current directory
 * `ls -F` lists working directories and files / unsure what -f does, but its similar, lists everything
 * `cd` - changes the directory
-* `pwd` -prints workrking directory
+* `pwd` -prints working directory
 * `cd ..` - takes you back up a directory
 * `cd ~ ` -takes you back to your home directory. a tilde character (`~``) works because Unix uses the tilde character as a short-hand way of specifying a home directory.
 * `cd -` changes to previous directory
@@ -27,7 +27,7 @@ Some basic terminology to be aware of
 * `mkdir` make directory command don't put spaces between folder names, use underscores or you have to do some bull shit fuckery with slashes (`\` is used to escape whitespace
 * `rm `e.g. `rm – draft.txt` Once melted it’s much harder to recover things than if put into the recycling bin so be careful
 * `rm –r `is recursive delete
-	* BE CAREFUL it removes directorys `rm -r ~` would delete EVERYTHING (maybe)
+	* BE CAREFUL it removes directories `rm -r ~` would delete EVERYTHING (maybe)
 * `cp` is a copy command. `cp -r` to copy directories
 * `mv` is the move rename and move command
 * syntax for `cp `/`mv	` is `cp path/to/file new/location/and/name`
@@ -41,7 +41,7 @@ Some basic terminology to be aware of
 relative vs absolute paths using the tilda `~` to make it an absolute wherever you are it will go to that area
 * `touch` allows the generation of a empty file. i.e `ubuntu@:~/workspace/Learning_unix$ touch test.txt`
 
-* `echo` is useful to paste inputs to the terminal screen text which by itself isnt super helpful but you can redirect the text using the '>' character to put files into a txt file i.e  `ubuntu@:~/workspace/Learning_unix$ echo "Call me Ishmael." > opening_lines.txt`
+* `echo` is useful to paste inputs to the terminal screen text which by itself isn’t super helpful but you can redirect the text using the '>' character to put files into a txt file i.e  `ubuntu@:~/workspace/Learning_unix$ echo "Call me Ishmael." > opening_lines.txt`
 
 * `less` allows us to see the opening lines of a text document.
 
@@ -51,14 +51,14 @@ relative vs absolute paths using the tilda `~` to make it an absolute wherever y
 
 * Nano is a basic terminal text edit you could open by typing: `nano example_text_file.txt`.  to use the commands at the bottom this symbol '^' means control so control+ a letter
 
-* `grep` allows for the searchoing of files to find lines that match a certain pattern. It has a lot of modifiers that you add after the grep i.e: `grep -i “opening_lines.txt”`
+* `grep` allows for the searching of files to find lines that match a certain pattern. It has a lot of modifiers that you add after the grep i.e: `grep -i “opening_lines.txt”`
 
-                * (-i) ignores case while matching
+ 	* `-i` ignores case while matching
 
 
 *  `|` <- this is the piping command which allows you to pipe one unix commands output to another so you could use grep to search for a file and the the `wc` command to word count it in one line of code.  **Whenever making a long pipe, test each step as you build it!** 
 
-*`top` and `htop` resource analysis, this lets you see what is running and how much resource (cpu allocation / memory) it is using.
+* `top` and `htop` resource analysis, this lets you see what is running and how much resource (cpu allocation / memory) it is using.
 
 # Recommended modules for learning Uix shell
 
@@ -68,6 +68,6 @@ relative vs absolute paths using the tilda `~` to make it an absolute wherever y
 Found here: [Griffith lab Unix bootcamp tutorial](https://github.com/griffithlab/rnaseq_tutorial/wiki/Unix-Bootcamp)
 
 ## Learning shell
-### This is an interactive website that builds off the griffith lab tutorial above and teaches you to use shell and write shell programmes
-
-Foudn here: http://www.learnshell.org/
+* This is an interactive website that builds off the griffith lab tutorial above and teaches you to use shell and write shell programmes
+	* Found here: http://www.learnshell.org/
+* [Bash Academy](bash.academy) is another resource that is very new — the guide is very in depth and if you want to master bash programming this would be a great place to start. However, just for basic usage it may be more than required.
