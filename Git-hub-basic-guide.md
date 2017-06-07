@@ -22,9 +22,9 @@ Go into the folder using the bash command cd and use the command `git init`
 
 Now you need to log into github and set stuff up
 
-`varun@varun-samsung:~$ git config --global user.name "Varun Venkatesh"`
-`varun@varun-samsung:~$ git config --global user.email "varun.venkatesh@gmail.com"`
-`varun@varun-samsung:~$ git config --global color.ui "auto"`
+* `varun@varun-samsung:~$ git config --global user.name "Varun Venkatesh"`
+* `varun@varun-samsung:~$ git config --global user.email "varun.venkatesh@gmail.com"`
+* `varun@varun-samsung:~$ git config --global color.ui "auto"`
 
 To check your status i.e log in etc use the command `git config -l`
 
