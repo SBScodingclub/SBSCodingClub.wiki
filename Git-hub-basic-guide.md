@@ -12,15 +12,22 @@ Github is most commonly used to host open source projects ans as such getting fa
 
 ![](https://github.com/SBScodingclub/SBSCodingClub/blob/master/git_wkflow.jpeg?raw=true)
 
+*Step 1:*
 
+Make a folder for your github to push and pull to our github. You can make a directory in linux using the code `mkdir`
 
-Git config set up  make a folder using mkdir and then use "git init" to initialize the folder as a repository 
+Go into the folder using the bash command cd and use the command `git init`  
 
-varun@varun-samsung:~$ git config --global user.name "Varun Venkatesh"
-varun@varun-samsung:~$ git config --global user.email "varun.venkatesh@gmail.com"
-varun@varun-samsung:~$ git config --global color.ui "auto"
-varun@varun-samsung:~$ ^C
-varun@varun-samsung:~$ 
+*Step 2:*
+
+Now you need to log into github and set stuff up
+
+`varun@varun-samsung:~$ git config --global user.name "Varun Venkatesh"`
+`varun@varun-samsung:~$ git config --global user.email "varun.venkatesh@gmail.com"`
+`varun@varun-samsung:~$ git config --global color.ui "auto"`
+
+To check your status i.e log in etc use the command `git config -l`
+
 
 Git config - - list allows you to see your creds on git
 
