@@ -61,3 +61,15 @@ NEVER NEST GIT REPOSITORI?ES
 ALSO display file path to picture lets you view images form the terminal
 
 Usfel cimmand git remote –v    what repository am I pulling from?
+
+Addition, how to put stuiff on to the staging area 
+
+
+#Let's add all the files to our git staging area
+git add -A #the -A flag tells it git you want everything
+
+#Now we can commit
+git commit -m "My first website commit. The begining of greatness"
+
+#Now we push. Note the addendum to normal pushing
+git push origin master
